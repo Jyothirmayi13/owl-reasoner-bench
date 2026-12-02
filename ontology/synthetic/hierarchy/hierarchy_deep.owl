@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C096">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C095"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C102">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C099">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C098"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C059">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C058"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C081">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C080"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C024">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C079">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C078"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C029">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C028"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C023">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C026"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C076">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C075"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C122">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C121"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C010">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C009"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C100">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C099"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C075">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C074"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C107">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C106"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C120">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C119"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C101">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C100"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C108">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C107"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C082">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C081"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C109">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C108"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C020">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C019"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C057">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C056"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C127">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C126"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C068">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C067"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C060">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C059"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C121">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C120"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C045">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C044"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>hierarchy_deep</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C067">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C066"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C073">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C072"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C116">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C115"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C052">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C051"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C092">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C091"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C072">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C071"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C031">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C030"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C064">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C063"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C043">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C042"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C044">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C043"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C111">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C110"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C035"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C117">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C116"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C051">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C050"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C105">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C104"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C006">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C005"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C119">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C118"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C095">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C094"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C049">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C048"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C106">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C105"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C089">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C088"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C077">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C076"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C037"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C034">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C033"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C014"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C126">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C125"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C080">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C079"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C084">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C083"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C094">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C093"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C013">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C028">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C027"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C104">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C103"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C086">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C085"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C083">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C082"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C110">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C109"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C029"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C047">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C046"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C061">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C060"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C040">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C039"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C098">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C097"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C041">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C040"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C026">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C032"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C055">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C054"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C093">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C092"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C039">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C038"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C048">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C047"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C084"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C042">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C041"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C088">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C087"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C091">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C090"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C065">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C064"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C036"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C053">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C052"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C007"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C113">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C112"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C063">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C062"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C124">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C123"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C074">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C073"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C087">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C086"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C031"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C114"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C019">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C022">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C021"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C012">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C125">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C124"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C005">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C004"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C050">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C049"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C069">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C068"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C062">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C061"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C122"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C078">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C077"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C090">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C089"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C011">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C066">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C065"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C070">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C069"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C046">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C045"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C054">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C053"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C035">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C034"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C056">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C055"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C058">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C057"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C009">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C000"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C112">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C111"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C097">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C096"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C118">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C117"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C071">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C070"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C114">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C113"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C017"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/hierarchy_deep_C003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://owlbench.org/ontology/hierarchy_deep_C002"/>
+  </rdf:Description>
+</rdf:RDF>
