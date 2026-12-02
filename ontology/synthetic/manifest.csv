@@ -1,9 +1,0 @@
-ontology_id,category,description,file,triples,classes,object_properties,individuals,subclass_axioms
-hierarchy_shallow,hierarchy,shallow hierarchy; 128 classes and 127 subclass edges,ontology/synthetic/hierarchy/hierarchy_shallow.owl,257,128,0,0,127
-hierarchy_balanced,hierarchy,balanced hierarchy; 128 classes and 127 subclass edges,ontology/synthetic/hierarchy/hierarchy_balanced.owl,257,128,0,0,127
-hierarchy_deep,hierarchy,deep hierarchy; 128 classes and 127 subclass edges,ontology/synthetic/hierarchy/hierarchy_deep.owl,257,128,0,0,127
-relationships_sparse,relationships,sparse density; 120 individuals and 100 assertions,ontology/synthetic/relationships/relationships_sparse.owl,352,1,3,120,0
-relationships_medium,relationships,medium density; 120 individuals and 400 assertions,ontology/synthetic/relationships/relationships_medium.owl,652,1,3,120,0
-relationships_dense,relationships,dense density; 120 individuals and 800 assertions,ontology/synthetic/relationships/relationships_dense.owl,1052,1,3,120,0
-expressivity_owl2_el,expressivity,Existential restrictions (OWL 2 EL),ontology/synthetic/expressivity/expressivity_owl2_el.owl,282,80,40,0,40
-expressivity_non_el,expressivity,Union class expressions (outside OWL 2 EL),ontology/synthetic/expressivity/expressivity_non_el.owl,442,160,40,0,0
