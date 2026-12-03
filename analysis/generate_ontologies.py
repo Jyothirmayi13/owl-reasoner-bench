@@ -84,6 +84,7 @@ for shape in ["shallow", "balanced", "deep"]:
 # Only the number of assertions changes.
 # --------------------------------------------------
 
+
 def generate_relationships(level, edge_count, n=120):
     name = f"relationships_{level}"
     g = new_graph(name)
@@ -92,6 +93,7 @@ def generate_relationships(level, edge_count, n=120):
     g.add((person, RDF.type, OWL.Class))
 
     properties = [EX[f"{name}_related{i}"] for i in range(3)]
+
     for prop in properties:
         g.add((prop, RDF.type, OWL.ObjectProperty))
         g.add((prop, RDFS.domain, person))
@@ -103,35 +105,33 @@ def generate_relationships(level, edge_count, n=120):
         g.add((individual, RDF.type, OWL.NamedIndividual))
         g.add((individual, RDF.type, person))
 
-    added = 0
-    for i in range(n):
-        for j in range(n):
-            if i == j:
-                continue
-            if added >= edge_count:
-                break
+    # Distribute edges across individuals using a deterministic
+    # permutation. Increase the number of relationship rounds
+    # while keeping the degree distribution as balanced as possible.
+    for k in range(edge_count):
+        round_index = k // n
+        position = k % n
 
-            prop = properties[added % len(properties)]
-            g.add((individuals[i], prop, individuals[j]))
-            added += 1
+        source_index = (position * 37) % n
+        target_index = (source_index + round_index + 1) % n
 
-        if added >= edge_count:
-            break
+        prop = properties[k % len(properties)]
 
-    if added != edge_count:
-        raise RuntimeError("Could not generate requested edge count")
+        g.add((
+            individuals[source_index],
+            prop,
+            individuals[target_index]
+        ))
 
     save(
         g, "relationships", name,
         f"{level} density; {n} individuals and {edge_count} assertions"
     )
 
-for level, edges in [
-    ("sparse", 100),
-    ("medium", 400),
-    ("dense", 800)
-]:
-    generate_relationships(level, edges)
+# Generate all three relationship-density datasets.
+generate_relationships("sparse", 100)
+generate_relationships("medium", 400)
+generate_relationships("dense", 800)
 
 # --------------------------------------------------
 # EXPERIMENT 3: LOGICAL EXPRESSIVITY
