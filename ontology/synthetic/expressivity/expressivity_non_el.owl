@@ -4,1008 +4,1008 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <rdf:Description rdf:nodeID="N256473ce9a3942b3be4c107d44d971c8">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F021"/>
-    <rdf:rest rdf:nodeID="N90f6f26c85894b43abe7b7ded6fed16f"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C026">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nd1fff3b5d36040ada455f61aa420c33a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N26f16368a1f242b38d743c7d0ff111a8">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F019"/>
-    <rdf:rest rdf:nodeID="Nd6caf5aeb68346f5b3a218762688c9f3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F005">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F039">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3f1a39b7fce643ccbaec8993c158aac9">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative018"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb399c3962c1847b18fd53bf5d38cc882">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative010"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb66adb54d35d446d9c8ddbbd953e4e04">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F011"/>
-    <rdf:rest rdf:nodeID="N76d246ea5ecc4ea98a0926cc6a72dee4"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property015">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F010">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N58052ad116744f2a958a9bcff0836b62">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N3bac65df690a4c1982b848928c3b6e3e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb9a1d5026c4540158194cfb91f1671ad">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative016"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4a2260bc604c494580c304e8816cd90a">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F017"/>
-    <rdf:rest rdf:nodeID="N24e6f54aa5c24dc78c10aee2605f8d40"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naaf40bcd13e74a7f93e4f298ac8d1f9c">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F038"/>
-    <rdf:rest rdf:nodeID="N49e5bd9f177b4191ac729078170d4d3f"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C039">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nbc7ec98c3c784bc8bb7e56e12b3636ae"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbc7ec98c3c784bc8bb7e56e12b3636ae">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N0cb49f4bc0b045348b4e070ddd3ac362"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F036">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd1c4dfdbf67541b5942a47d761c41a77">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F034"/>
-    <rdf:rest rdf:nodeID="N54ff8526cd9c4299990b54a0ecdc4a8c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nac073899baf54909874eaa9fb1c3eec3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N334f098593d24cffb1dc087127f83786"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative025">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N364397f96be44515a6a4931cab98c4f7">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F012"/>
-    <rdf:rest rdf:nodeID="N2340419a30e3428a86117f1d76bf17de"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nefb963c2c69c478db325e82cc02bf623">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F037"/>
-    <rdf:rest rdf:nodeID="N2743bf35f2fb434c8b0be27c6f3e97e6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F009">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3bac65df690a4c1982b848928c3b6e3e">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F002"/>
-    <rdf:rest rdf:nodeID="Nd27ddb6f63d4487aaf1048aeed974b48"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1768d45993644c739685c79875fa35e6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative023"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na7f4a49cd2884f9a96998fb4ac44c8bd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N352aefea5e00407fbc6088fabc1633e1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property037">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C000">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nb61f1368b0f74318b1d0ee11ed32b93c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N39e1d842180347e99e3789df04a235bd">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F009"/>
-    <rdf:rest rdf:nodeID="Ne32ca9d1a2274669a4433efd687f2508"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C012">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N0e9721c861b2401688c449c0e56b7e2e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C007">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Na725af68d3f24da19645492e41a35ae2"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property020">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C010">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Ncd91ddbfff8044d895b0b4367eab4d36"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N03b17245a3f14398b07b1693d4fda5bf">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F013"/>
-    <rdf:rest rdf:nodeID="Na364bb6f0a9d4ca2b0136771ef8c2be3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N56a2d1e5f9bc4c85b65a671f3dae9a90">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F004"/>
-    <rdf:rest rdf:nodeID="N73c85057eca54914ae9c728da1ffe7f0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne433c81ab88c4b79aeca36443970666c">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F031"/>
-    <rdf:rest rdf:nodeID="Nc1432422bf2b44d2800732b919b2fffe"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8e2a8bb86fce401c9e912c032e862ada">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F035"/>
-    <rdf:rest rdf:nodeID="Nf7a21db0872044d69b3fa4951ab8e8f0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N38d8788b95fd4ed09fcb772fa436bcb1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nd1c4dfdbf67541b5942a47d761c41a77"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F001">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N918d215b12ba409a8274f347b230ea14">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F025"/>
-    <rdf:rest rdf:nodeID="N6e7ef7ca5b674bccb83e3206d5a256be"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative010">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C011">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N3f02c5bc98cc41f58a85d63a6000688c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C035">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nc1b390f7f2954fadb52f6f2b753580b1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na725af68d3f24da19645492e41a35ae2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N0b0839d02e01436aa0fcf2788071e55a"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C024">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nc29c0de712ee4e818ff2c08a1b5bf584"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N61b07222737f4794b824de6f5e2ef381">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative005"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N554cea9ff8a64351b6c50fa642133780">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nb84efa7f00bc4dc8b20ad39d9d9a8c9d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf7a21db0872044d69b3fa4951ab8e8f0">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative035"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F008">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nea6b6513b6dd4158b961acc9da5f17f3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative003"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F027">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property009">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9c8b94d7c07744219ba5721d0b6f7128">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N4a2260bc604c494580c304e8816cd90a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0cf610f1dbcc49f7935f3b4d8fa87006">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F018"/>
-    <rdf:rest rdf:nodeID="N3f1a39b7fce643ccbaec8993c158aac9"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C025">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N0f6790d689a24ddf9d6761469b880164"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb1c5ed4f4d134279bd74ed34cad4d029">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F014"/>
-    <rdf:rest rdf:nodeID="N9f184088a5434d04a283f5a0eeeff0a3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1021265489664e05a38629e1036be8bf">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F000"/>
-    <rdf:rest rdf:nodeID="N3918650b4a3c4b2f821e5085a0c853a6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N92c53719d4234751871698ad7bfcea1b">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F024"/>
-    <rdf:rest rdf:nodeID="N883a5f97cbc04535a5bad7532c51da01"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C016">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nc41bef2dc637446683b8efb51d960298"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:label>expressivity_non_el</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F034">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N90d392725d3d4f6d917f92eac9116e18">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nb1c5ed4f4d134279bd74ed34cad4d029"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0e9721c861b2401688c449c0e56b7e2e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N364397f96be44515a6a4931cab98c4f7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N266fcfd067d341dbb955a46e4c7a37a0">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nd030f872cf894ebc8b64af2a925dcc13"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C004">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N396b770d1da44bc08277c0a85c6adacd"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C020">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nac073899baf54909874eaa9fb1c3eec3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property035">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative014">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C008">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N5a53812dd34b4ff3959b0ef0532a77bb"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C036">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N266fcfd067d341dbb955a46e4c7a37a0"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C033">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N1a4446fde36549da9535524e35c3d114"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative002">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc00cf50a7a004575b2eabf43f8ce7038">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nde6247827ae44addb2950cd50c75f7b6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N10e0e91b6ef1434eb6b5d501d7e843a3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F010"/>
-    <rdf:rest rdf:nodeID="Nb399c3962c1847b18fd53bf5d38cc882"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndb54fb19a303403cbe79d26c9b1ba1ec">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N6d5c928ce0274ade99789daa141351fe"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4367670766f64b509c84a3ed64323489">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F001"/>
-    <rdf:rest rdf:nodeID="N69f1c6b8f3a14f6bb3e6b0d793f5b606"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd1fff3b5d36040ada455f61aa420c33a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N68005de5011c4b6eb49bde2236ee12b4"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C028">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Na7f4a49cd2884f9a96998fb4ac44c8bd"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property010">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C003">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Ne4c4679715af4b8495db28c063d4330c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N02bbe7590c7e4d3f9a16a50943322e7d">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative020"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7dafc99aec2c4586ae72495fb162b8de">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F008"/>
-    <rdf:rest rdf:nodeID="Ncd8a309ab78f47ccac2d1681f25deaed"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nde6247827ae44addb2950cd50c75f7b6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F005"/>
-    <rdf:rest rdf:nodeID="N61b07222737f4794b824de6f5e2ef381"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property025">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c288100c2e44151bd3abce22e6ddb1b">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nefb963c2c69c478db325e82cc02bf623"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1d8a8de672814714b3f6e8c402a7c63a">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F033"/>
-    <rdf:rest rdf:nodeID="Nd309cdac7ae343d393cf428535a246be"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property006">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property004">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N73c85057eca54914ae9c728da1ffe7f0">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative004"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property028">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N24e6f54aa5c24dc78c10aee2605f8d40">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative017"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc29c0de712ee4e818ff2c08a1b5bf584">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N92c53719d4234751871698ad7bfcea1b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative026">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative005">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative035">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F007">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6ea2e8d5268b4b4da1bdf03027f31706">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N5c2f9061ab6747debd846eaaca1d2823"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5c63d44969ff49c8abd0706d36654dc0">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N0d3cc66bea8e4a2dbe5227f4461b1741"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4f1a417bd27443c9b1af4c1c460d96fb">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F022"/>
-    <rdf:rest rdf:nodeID="N8772e22f52104cceb00301f63d515849"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb47ad7281f374874bb4d90ebc0a08347">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N256473ce9a3942b3be4c107d44d971c8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property001">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F033">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N334f098593d24cffb1dc087127f83786">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F020"/>
-    <rdf:rest rdf:nodeID="N02bbe7590c7e4d3f9a16a50943322e7d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2910f7e7c75d40ed855eab5f3113f24d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Ncf8404871dfe4d17a97b87b5e56e22a7"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C038">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nae1d8c04a20b4643b518c4567b92b1d4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncd91ddbfff8044d895b0b4367eab4d36">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N10e0e91b6ef1434eb6b5d501d7e843a3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative015">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C030">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N554cea9ff8a64351b6c50fa642133780"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6d5c928ce0274ade99789daa141351fe">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F032"/>
-    <rdf:rest rdf:nodeID="N686ea5ab568e4185aa37d3c068f58bb3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property022">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative031">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative036">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property013">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfe401b72183c47e5b33745fe3db2734e">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative036"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5c2f9061ab6747debd846eaaca1d2823">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F027"/>
-    <rdf:rest rdf:nodeID="Ncc23a465459b4bfaaba3606240df62d6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F002">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property023">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd6caf5aeb68346f5b3a218762688c9f3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative019"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3bc4fb2dc8c94231b65bd5092a95a4d5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nc215c7609f414a169b1d70465ce8e168"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne171a38a0f6c429c9a9d67cb36e18638">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Ne433c81ab88c4b79aeca36443970666c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncd8a309ab78f47ccac2d1681f25deaed">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative008"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb3134c3624704f21b471300f8407d3c6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F016"/>
-    <rdf:rest rdf:nodeID="Nb9a1d5026c4540158194cfb91f1671ad"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb61f1368b0f74318b1d0ee11ed32b93c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N1021265489664e05a38629e1036be8bf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F013">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N396b770d1da44bc08277c0a85c6adacd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N56a2d1e5f9bc4c85b65a671f3dae9a90"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C017">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N9c8b94d7c07744219ba5721d0b6f7128"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb9e85208e4de48718a5fa23fffa09919">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative015"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3f02c5bc98cc41f58a85d63a6000688c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nb66adb54d35d446d9c8ddbbd953e4e04"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9f184088a5434d04a283f5a0eeeff0a3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative014"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne1ca2add1f6a4f32967644b7195aeb9a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N03b17245a3f14398b07b1693d4fda5bf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na364bb6f0a9d4ca2b0136771ef8c2be3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative013"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative016">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c8bd4c2c41f4688b8f5dd0c0f16a461">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F006"/>
-    <rdf:rest rdf:nodeID="N2fb9efc36fdc4797be600161ff76c3d7"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C034">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N38d8788b95fd4ed09fcb772fa436bcb1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative017">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C029">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N3bc4fb2dc8c94231b65bd5092a95a4d5"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F000">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb84efa7f00bc4dc8b20ad39d9d9a8c9d">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F030"/>
-    <rdf:rest rdf:nodeID="Nfd027da456a84b51b6d8332533973ced"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property034">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C009">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N61cea126ede94ab9805302d99a271ca4"/>
+    <owl:equivalentClass rdf:nodeID="N53a5437ebebd43aea8e3f99aa8c7dcf7"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative033">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F028">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property007">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative006">
+  <rdf:Description rdf:nodeID="N47797600f28e461dbc2d7c99a9358cc7">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N9dd48cae852a40aeb7a4d7d68148cac9"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0cb49f4bc0b045348b4e070ddd3ac362">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F039"/>
-    <rdf:rest rdf:nodeID="N274c99940f284bac81201af33a24565b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nae1d8c04a20b4643b518c4567b92b1d4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Naaf40bcd13e74a7f93e4f298ac8d1f9c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property019">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C005">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nc00cf50a7a004575b2eabf43f8ce7038"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C021">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nb47ad7281f374874bb4d90ebc0a08347"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F021">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative024">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfd027da456a84b51b6d8332533973ced">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative030"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F003">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative000">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N98bc39e9be9146978f6047b06cd55178">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F003"/>
-    <rdf:rest rdf:nodeID="Nea6b6513b6dd4158b961acc9da5f17f3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C013">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Ne1ca2add1f6a4f32967644b7195aeb9a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0b0839d02e01436aa0fcf2788071e55a">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F007"/>
-    <rdf:rest rdf:nodeID="Nc255978293e84f06a4da3afb274a8154"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F019">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N46bc6a6806ac4f2b86eb446a9a46f997">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N0cf610f1dbcc49f7935f3b4d8fa87006"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property016">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative007">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative029">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative038">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C037">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N0c288100c2e44151bd3abce22e6ddb1b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc1432422bf2b44d2800732b919b2fffe">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative031"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative037">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne32ca9d1a2274669a4433efd687f2508">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative009"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N883a5f97cbc04535a5bad7532c51da01">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative024"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N61cea126ede94ab9805302d99a271ca4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N39e1d842180347e99e3789df04a235bd"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1a4446fde36549da9535524e35c3d114">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N1d8a8de672814714b3f6e8c402a7c63a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne4c4679715af4b8495db28c063d4330c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N98bc39e9be9146978f6047b06cd55178"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C001">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N7549f2e3d44849198f03a133d822c6f8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C018">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N46bc6a6806ac4f2b86eb446a9a46f997"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N69f1c6b8f3a14f6bb3e6b0d793f5b606">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative001"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property038">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative027">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncf8404871dfe4d17a97b87b5e56e22a7">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F015"/>
-    <rdf:rest rdf:nodeID="Nb9e85208e4de48718a5fa23fffa09919"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc1b390f7f2954fadb52f6f2b753580b1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N8e2a8bb86fce401c9e912c032e862ada"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N49e5bd9f177b4191ac729078170d4d3f">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative038"/>
+  <rdf:Description rdf:nodeID="N52aa2944e37449aca98101e6e55aca55">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative012"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property005">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N8e217ce7dbf244f0a7abec338e29f68a">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative028"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N54ff8526cd9c4299990b54a0ecdc4a8c">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative034"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F022">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C026">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative020">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2fb9efc36fdc4797be600161ff76c3d7">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative006"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C032">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Ndb54fb19a303403cbe79d26c9b1ba1ec"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F025">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N76d246ea5ecc4ea98a0926cc6a72dee4">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative011"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncc23a465459b4bfaaba3606240df62d6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative027"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F028">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc255978293e84f06a4da3afb274a8154">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative007"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property008">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0d3cc66bea8e4a2dbe5227f4461b1741">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F023"/>
-    <rdf:rest rdf:nodeID="N1768d45993644c739685c79875fa35e6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative023">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property000">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0f6790d689a24ddf9d6761469b880164">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N918d215b12ba409a8274f347b230ea14"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc215c7609f414a169b1d70465ce8e168">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F029"/>
-    <rdf:rest rdf:nodeID="Naef2e38c3ec34d939974662014aa6ff2"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F023">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N352aefea5e00407fbc6088fabc1633e1">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F028"/>
-    <rdf:rest rdf:nodeID="N8e217ce7dbf244f0a7abec338e29f68a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc41bef2dc637446683b8efb51d960298">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="Nb3134c3624704f21b471300f8407d3c6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F015">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6e7ef7ca5b674bccb83e3206d5a256be">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative025"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F032">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F030">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N274c99940f284bac81201af33a24565b">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative039"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nce8e7a07737e4c46afbdb4b2afc05ff3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative026"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property039">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F012">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative001">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C002">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N58052ad116744f2a958a9bcff0836b62"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C031">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Ne171a38a0f6c429c9a9d67cb36e18638"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative011">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd27ddb6f63d4487aaf1048aeed974b48">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative002"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property017">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5a53812dd34b4ff3959b0ef0532a77bb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N7dafc99aec2c4586ae72495fb162b8de"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C015">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N2910f7e7c75d40ed855eab5f3113f24d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C022">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nc156a21d09194554852fc37f0d4c0eb6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd309cdac7ae343d393cf428535a246be">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative033"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F029">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property027">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C023">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N5c63d44969ff49c8abd0706d36654dc0"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative028">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C027">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N6ea2e8d5268b4b4da1bdf03027f31706"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C019">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nbf71806f5b41423589b5824af2935e94"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative021">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative034">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative008">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative013">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property011">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf71806f5b41423589b5824af2935e94">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N26f16368a1f242b38d743c7d0ff111a8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property030">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F017">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2743bf35f2fb434c8b0be27c6f3e97e6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative037"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C014">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N90d392725d3d4f6d917f92eac9116e18"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N90f6f26c85894b43abe7b7ded6fed16f">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative021"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property003">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naef2e38c3ec34d939974662014aa6ff2">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative029"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative009">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc156a21d09194554852fc37f0d4c0eb6">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N4f1a417bd27443c9b1af4c1c460d96fb"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative019">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N68005de5011c4b6eb49bde2236ee12b4">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F026"/>
-    <rdf:rest rdf:nodeID="Nce8e7a07737e4c46afbdb4b2afc05ff3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative012">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F035">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property036">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd030f872cf894ebc8b64af2a925dcc13">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F036"/>
-    <rdf:rest rdf:nodeID="Nfe401b72183c47e5b33745fe3db2734e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F037">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property012">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative004">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F038">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N686ea5ab568e4185aa37d3c068f58bb3">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative032"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2340419a30e3428a86117f1d76bf17de">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative012"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property026">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property029">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N08dea171d8f044bd9a6b0a89f7319ede">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N0c8bd4c2c41f4688b8f5dd0c0f16a461"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property024">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8772e22f52104cceb00301f63d515849">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative022"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F004">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F016">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Na1383342795b4d96af7d2a0f1b68951b"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property033">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative018">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F002">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property018">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C024">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Ne8e6ead666a5413bb77d641725cb0fab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N053fc4474d7246d39fead054d13f93f1">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F016"/>
+    <rdf:rest rdf:nodeID="Na134e32282024cea89b11fbc69277109"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N700c6ba3ecdf44d68ce2f683d140c74d">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F033"/>
+    <rdf:rest rdf:nodeID="Na34bfab5c52e4197ae178274ff4e389a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na03dccc9a5b24c9194f2ee5ca7bb04d4">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative038"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property024">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F011">
+  <rdf:Description rdf:nodeID="N76ca32a69bdf406689ee514f58a5b991">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative014"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative024">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06ebbc0e2a0e40109a1dccc1fcb83402">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F015"/>
+    <rdf:rest rdf:nodeID="Ne8c0edf5dffd4357ac84169901bdf0ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65a284572434461c9af02f78ac4abe5f">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative024"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06461b20db5c47b79f1fed786e073321">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F002"/>
+    <rdf:rest rdf:nodeID="N4b5069c22c514d0bbacf7a5e99093ee1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne8c0edf5dffd4357ac84169901bdf0ee">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative015"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0691f572a404578b9ae21d1330b385d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ne5aba80852b344f2a0b6c68a239f5e79"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative012">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9dd48cae852a40aeb7a4d7d68148cac9">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F037"/>
+    <rdf:rest rdf:nodeID="N3a19555772d44389bb4fde2045c6be15"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative020">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N36b8c86698154e17bf1b82d7f43cb0c2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N700c6ba3ecdf44d68ce2f683d140c74d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C029">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N2f87b6c379f3405b93796583eb230198"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf810e6798e5943daa6bf70e441bd98bd">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative009"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09f2b610010f4337920362a9af14754c">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F017"/>
+    <rdf:rest rdf:nodeID="Na8d0977921274ed19f0833834c23f877"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1ab5063dd1448de81459e1dbf416e24">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative039"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property023">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nabda6387239f4b079a8f301f8b2d2228">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative036"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N117813ccc86b48ce9a551eca4f026f3f">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative018"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39887128781c47f0b9503fc46b8979b8">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F000"/>
+    <rdf:rest rdf:nodeID="Ne84252d60bde45bcb4b6bd2c7fa816ea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0483f2cd1ef49918acf7a055fae2915">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N5a11438d51d84c7d802c3d9e19984f59"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1383342795b4d96af7d2a0f1b68951b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N2e363aec72f14b6ba193959e0e472f38"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N513732211bea4bf5a47fcc8681baa376">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nae5f4638d6ba404f8dfd41c8f0806acf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N51285b7d1e0440f9ae92b6f8f4d83390">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F030"/>
+    <rdf:rest rdf:nodeID="N9ff593d8345c41b699897a7c9e48d5a6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c84435925dc44a585612faea1edf35b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ne3a54c18a60d4d3ab12fe47c09f3242c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3f1108b69f14a41a0474e296d0d93ea">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative023"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd370311a5a43491daa9123e883bf3c0c">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative031"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21c420f8c1a142489d68e8b8c22ee792">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F018"/>
+    <rdf:rest rdf:nodeID="N117813ccc86b48ce9a551eca4f026f3f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e363aec72f14b6ba193959e0e472f38">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F026"/>
+    <rdf:rest rdf:nodeID="N0407a9eee9be4763895182fbf07b6a31"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N71f5849189444330a523fed45ee9d9f9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N417070903fad476893830e6bde8be762">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N0367e66d078742d7a69ce31293938f94"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92c1207aba1248599d45da66284f3b7e">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative020"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C006">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N6b259875fc694b049da9f17680e3cae4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9fbde2927bea4d09b6bccabb116ec3aa">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative008"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C011">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nb0691f572a404578b9ae21d1330b385d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property028">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6aa7fc62bb3144bdaa00c684960148ba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N51285b7d1e0440f9ae92b6f8f4d83390"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N451de2c102d446c6b873fc1fe03e5d77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nb91f8c24c6004fd6b9a323c8a55df5cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0c09ab3102b467ea0df52d91e87f366">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F039"/>
+    <rdf:rest rdf:nodeID="Ne1ab5063dd1448de81459e1dbf416e24"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb5813cd97dc4dc38b885112169974ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nf424cd2444884a6d96efa0234782282c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc60fda0422a3432797b4a13295e135b0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N08b229f39b8749dfb1d9e6777133f1c6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf424cd2444884a6d96efa0234782282c">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F014"/>
+    <rdf:rest rdf:nodeID="N76ca32a69bdf406689ee514f58a5b991"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C013">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N513732211bea4bf5a47fcc8681baa376"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b5069c22c514d0bbacf7a5e99093ee1">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative002"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0367e66d078742d7a69ce31293938f94">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F021"/>
+    <rdf:rest rdf:nodeID="Nf320d7dd9f304e91be4e969419fb6c5d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce3054ee45c048248cc0dda0b08f264c">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F035"/>
+    <rdf:rest rdf:nodeID="Nd9e27c56f59e42f79db74028d1e934de"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F035">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F006">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative022">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property031">
+  <rdf:Description rdf:nodeID="N3307896d5d664a64bba6397a4547e751">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F004"/>
+    <rdf:rest rdf:nodeID="N97286ba02a3b401f9336df9e9ac41342"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5aba80852b344f2a0b6c68a239f5e79">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F011"/>
+    <rdf:rest rdf:nodeID="Ne462aa2d32b84dca90002eac836e7f74"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N5f3013265cae4a339183c8bf48065b80"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na134e32282024cea89b11fbc69277109">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative016"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65be8bf0507e492dba60cdfa5093add6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N21c420f8c1a142489d68e8b8c22ee792"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N003b25e185bf4eb8a8150b3c191c69b4">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative003"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08ce0f59ecff43919296ad88fb8924bf">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F008"/>
+    <rdf:rest rdf:nodeID="N9fbde2927bea4d09b6bccabb116ec3aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative009">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf320d7dd9f304e91be4e969419fb6c5d">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative021"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a11438d51d84c7d802c3d9e19984f59">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F003"/>
+    <rdf:rest rdf:nodeID="N003b25e185bf4eb8a8150b3c191c69b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d50aa79d8d34f40936fdc39fc8afaa5">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative001"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property003">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F006">
+  <rdf:Description rdf:nodeID="Nfe733117689f477aaee09345ab98bdec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nce3054ee45c048248cc0dda0b08f264c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C034">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N6220e994ab4d44a991a366ed0c231ad3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83b31a1c30bb4412bb83971ce07c4afc">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F010"/>
+    <rdf:rest rdf:nodeID="N0b7380c1d6fb4d078cec77af9d46467a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72d7d505403c4674a3fecb49b2753460">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative005"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N71f5849189444330a523fed45ee9d9f9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N575ac1506f244c9b940b566636a0b286"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N92f6ffa98d5a4d42a997683b9791cf8f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C005">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nc60fda0422a3432797b4a13295e135b0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property012">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08b229f39b8749dfb1d9e6777133f1c6">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F005"/>
+    <rdf:rest rdf:nodeID="N72d7d505403c4674a3fecb49b2753460"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative039">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N45a360840bb54bb0bd211ce2a6ae436a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N06461b20db5c47b79f1fed786e073321"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec6bb7554e834139bb9be17285c37d4f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N3307896d5d664a64bba6397a4547e751"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne84252d60bde45bcb4b6bd2c7fa816ea">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative000"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Naaa678e5487c4702ad0f78c1f0ef54f0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N271e477a9b72426da1930e002b7fded0">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F023"/>
+    <rdf:rest rdf:nodeID="Nd3f1108b69f14a41a0474e296d0d93ea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f3013265cae4a339183c8bf48065b80">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Neebd774d8f7d49619f9d5a4730add039"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C020">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N4eb354d3827242b38e70e51935d6e2be"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8d0977921274ed19f0833834c23f877">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative017"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25409706364a4785bbd48e8ed0ceac8b">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative029"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne86e531c836a4b3ab6f06fb4fee2af30">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative013"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nb60816d9a2fb44e98fbc22b2133e98ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb47a857610e1482dbf9a3340162d4363">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F009"/>
+    <rdf:rest rdf:nodeID="Nf810e6798e5943daa6bf70e441bd98bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N50bbea520fb84602b73bccd58640e2cd">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative006"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b259875fc694b049da9f17680e3cae4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N987c695c59224765acef00521769146f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nd4960c11a4e34304a81e7771434491ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N575ac1506f244c9b940b566636a0b286">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F007"/>
+    <rdf:rest rdf:nodeID="N4c65b5cc4a5e456fa329dd6030ea9335"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative023">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c7b86aadbbe4b4fa576ada32eee5bf4">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F036"/>
+    <rdf:rest rdf:nodeID="Nabda6387239f4b079a8f301f8b2d2228"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N1c03f633fac04eec861e832412efaceb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56755b2172a441d698df8f35c579cfeb">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F029"/>
+    <rdf:rest rdf:nodeID="N25409706364a4785bbd48e8ed0ceac8b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property026">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90ceb50d46924427add869ee2d47d286">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative028"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb60816d9a2fb44e98fbc22b2133e98ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N39887128781c47f0b9503fc46b8979b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4eb354d3827242b38e70e51935d6e2be">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N01258ed3d9ae4ff5896afc34781060ea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nd0483f2cd1ef49918acf7a055fae2915"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nc8de3904197a400fb4d6b9bede772786"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae5f4638d6ba404f8dfd41c8f0806acf">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F013"/>
+    <rdf:rest rdf:nodeID="Ne86e531c836a4b3ab6f06fb4fee2af30"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2f87b6c379f3405b93796583eb230198">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N56755b2172a441d698df8f35c579cfeb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9e27c56f59e42f79db74028d1e934de">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative035"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66e99dd06ed34cb7af0bee0026518c10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N6beae56e067e48108299858308a26b73"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N1dde489820704b97be3547c74e0201b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N01258ed3d9ae4ff5896afc34781060ea">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F020"/>
+    <rdf:rest rdf:nodeID="N92c1207aba1248599d45da66284f3b7e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72e9c9b0496e43c69a72f7bbf471fc65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N271e477a9b72426da1930e002b7fded0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property006">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property019">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc8de3904197a400fb4d6b9bede772786">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N053fc4474d7246d39fead054d13f93f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb91f8c24c6004fd6b9a323c8a55df5cf">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F012"/>
+    <rdf:rest rdf:nodeID="N52aa2944e37449aca98101e6e55aca55"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property039">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C019">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N85fc760ce9a14bc0863198aa78d3ac31"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2454813527cf460fab05da079cd8acbd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N06ebbc0e2a0e40109a1dccc1fcb83402"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N29416b231501457588c4a738b29134e6">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative025"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b7380c1d6fb4d078cec77af9d46467a">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative010"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne462aa2d32b84dca90002eac836e7f74">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative011"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Neb5813cd97dc4dc38b885112169974ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N45a360840bb54bb0bd211ce2a6ae436a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85fc760ce9a14bc0863198aa78d3ac31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N9d964339ae074720834b3a7afb1476e3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na34bfab5c52e4197ae178274ff4e389a">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative033"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative028">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C028">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N53da671bf9ee4e7bb889f96cbf94324d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N417070903fad476893830e6bde8be762"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne8e6ead666a5413bb77d641725cb0fab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nf4453587bebe4f639c26474009284792"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1dde489820704b97be3547c74e0201b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N09f2b610010f4337920362a9af14754c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43e9e2747ffb45cd90f2bbc4406c7c3e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nd0c09ab3102b467ea0df52d91e87f366"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative034">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndcd015b39c7b4ff9be576f22d0283be8">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative027"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c65b5cc4a5e456fa329dd6030ea9335">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative007"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F023">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0407a9eee9be4763895182fbf07b6a31">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative026"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F039">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C010">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N6930010d91e1499d816d1b9964d9c001"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5dfe7185371941858b4a65638e79af3b">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F028"/>
+    <rdf:rest rdf:nodeID="N90ceb50d46924427add869ee2d47d286"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ff593d8345c41b699897a7c9e48d5a6">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative030"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C039">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N43e9e2747ffb45cd90f2bbc4406c7c3e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N2454813527cf460fab05da079cd8acbd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property020">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property034">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97286ba02a3b401f9336df9e9ac41342">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative004"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naaa678e5487c4702ad0f78c1f0ef54f0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N821a169709214184806cd696ef6f231d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property027">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92f6ffa98d5a4d42a997683b9791cf8f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ne1176d8accd54e499ed610934dcdedea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative013">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6220e994ab4d44a991a366ed0c231ad3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N913744a0a54548279229bde3dae05907"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d964339ae074720834b3a7afb1476e3">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F019"/>
+    <rdf:rest rdf:nodeID="Nbcc2d20b5204429ca76dd71ef513dfd6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53da671bf9ee4e7bb889f96cbf94324d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N5dfe7185371941858b4a65638e79af3b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F022">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b135d3f0cd4423ea50281f9c281d59e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N08ce0f59ecff43919296ad88fb8924bf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative010">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1176d8accd54e499ed610934dcdedea">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F038"/>
+    <rdf:rest rdf:nodeID="Na03dccc9a5b24c9194f2ee5ca7bb04d4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property009">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N6aa7fc62bb3144bdaa00c684960148ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N6c84435925dc44a585612faea1edf35b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N36b8c86698154e17bf1b82d7f43cb0c2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F009">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property013">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nec6bb7554e834139bb9be17285c37d4f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c03f633fac04eec861e832412efaceb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N7144617271424cdeb01dbc59efee6bc9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative005">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N47797600f28e461dbc2d7c99a9358cc7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53a5437ebebd43aea8e3f99aa8c7dcf7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nb47a857610e1482dbf9a3340162d4363"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3a54c18a60d4d3ab12fe47c09f3242c">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F032"/>
+    <rdf:rest rdf:nodeID="Nf7bbb132241747569f6597e53744e513"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative029">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F013">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N65be8bf0507e492dba60cdfa5093add6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N821a169709214184806cd696ef6f231d">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F001"/>
+    <rdf:rest rdf:nodeID="N7d50aa79d8d34f40936fdc39fc8afaa5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcc2d20b5204429ca76dd71ef513dfd6">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative019"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C012">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N451de2c102d446c6b873fc1fe03e5d77"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C023">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N72e9c9b0496e43c69a72f7bbf471fc65"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F005">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C035">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nfe733117689f477aaee09345ab98bdec"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative035">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N987c695c59224765acef00521769146f">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F006"/>
+    <rdf:rest rdf:nodeID="N50bbea520fb84602b73bccd58640e2cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6beae56e067e48108299858308a26b73">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F031"/>
+    <rdf:rest rdf:nodeID="Nd370311a5a43491daa9123e883bf3c0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property011">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property035">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d0ddf48163343b49d94d9759f912810">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative022"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na30e786754a148398a04c96c8e079fca">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative034"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a19555772d44389bb4fde2045c6be15">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative037"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F012">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf7bbb132241747569f6597e53744e513">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative032"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative019">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative006">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative031">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative038">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N2b135d3f0cd4423ea50281f9c281d59e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neebd774d8f7d49619f9d5a4730add039">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F025"/>
+    <rdf:rest rdf:nodeID="N29416b231501457588c4a738b29134e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F029">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>expressivity_non_el</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nafba2697db2b472b85ba1f151495ca24">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F022"/>
+    <rdf:rest rdf:nodeID="N3d0ddf48163343b49d94d9759f912810"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F019">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F026">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F031">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property002">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C006">
+  <rdf:Description rdf:nodeID="N6930010d91e1499d816d1b9964d9c001">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="N08dea171d8f044bd9a6b0a89f7319ede"/>
+    <owl:unionOf rdf:nodeID="N83b31a1c30bb4412bb83971ce07c4afc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N3918650b4a3c4b2f821e5085a0c853a6">
-    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_Alternative000"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property021">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property014">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  <rdf:Description rdf:nodeID="Nf4453587bebe4f639c26474009284792">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F024"/>
+    <rdf:rest rdf:nodeID="N65a284572434461c9af02f78ac4abe5f"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F024">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N7549f2e3d44849198f03a133d822c6f8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N4367670766f64b509c84a3ed64323489"/>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F026">
+  <rdf:Description rdf:nodeID="N913744a0a54548279229bde3dae05907">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F034"/>
+    <rdf:rest rdf:nodeID="Na30e786754a148398a04c96c8e079fca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C031">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N66e99dd06ed34cb7af0bee0026518c10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4960c11a4e34304a81e7771434491ee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N1c7b86aadbbe4b4fa576ada32eee5bf4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b5c253d99ed46009ea9de5ebd7a0015">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nafba2697db2b472b85ba1f151495ca24"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property031">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_C022">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N8b5c253d99ed46009ea9de5ebd7a0015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property022">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7144617271424cdeb01dbc59efee6bc9">
+    <rdf:first rdf:resource="http://owlbench.org/ontology/expressivity_non_el_F027"/>
+    <rdf:rest rdf:nodeID="Ndcd015b39c7b4ff9be576f22d0283be8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative011">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative030">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F010">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative039">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative001">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F014">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative026">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative032">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property010">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F011">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_Alternative003">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F034">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property032">
+  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_property029">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F020">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://owlbench.org/ontology/expressivity_non_el_F018">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
 </rdf:RDF>

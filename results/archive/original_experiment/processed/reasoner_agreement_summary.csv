@@ -1,0 +1,4 @@
+Reasoner_A,Reasoner_B,Comparison_Status,Comparisons
+ELK,HermiT,MATCH,70
+ELK,Openllet,MATCH,70
+HermiT,Openllet,MATCH,80
